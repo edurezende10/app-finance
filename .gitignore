@@ -1,0 +1,21 @@
+# .gitignore for app-finance project
+# Node dependencies
+node_modules/
+
+# Backend specific
+backend/node_modules/
+backend/.env
+backend/*.log
+
+# Frontend specific
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/*.log
+
+# Vite cache
+.vite/
+
+# OS generated files
+.DS_Store
+Thumbs.db
